@@ -1,0 +1,34 @@
+# Kegel & Pelvic Floor Trainer
+
+> Kegel & Pelvic Floor Trainer is an iPhone app with guided Kegel workouts of 2–6 minutes. A calm voice leads each move, and six programs fit the moments of your day.
+
+Not yet released on the App Store; Requires iOS 18.0 or later. Not medical advice. Talk to your doctor about pelvic floor health.
+
+## Key facts
+
+- Name: Kegel & Pelvic Floor Trainer (Kegel Trainer for short). This site is only about this app, not about other App Store apps with "Kegel Trainer" in their names.
+- Made by: Denis Zinin, independent iOS developer.
+- Platform: iPhone. Requires iOS 18.0 or later.
+- Status: coming soon to the App Store.
+- Price: free to start. Step by step and At your desk on levels 1–2, reminders, the diary, the last 7 days of progress, the widget and Apple Health are free; everything else is a one-time Full Version purchase, not a subscription.
+- Website: https://kegeltrainerapp.com/
+- Blog (Kegel exercise guides and release notes): https://kegeltrainerapp.com/blog/
+- Also in: Español (https://kegeltrainerapp.com/es/), Português (Brasil) (https://kegeltrainerapp.com/pt-br/), Deutsch (https://kegeltrainerapp.com/de/), Français (https://kegeltrainerapp.com/fr/), Italiano (https://kegeltrainerapp.com/it/), Nederlands (https://kegeltrainerapp.com/nl/), Polski (https://kegeltrainerapp.com/pl/), Čeština (https://kegeltrainerapp.com/cs/), Svenska (https://kegeltrainerapp.com/sv/), Norsk (https://kegeltrainerapp.com/nb/), Dansk (https://kegeltrainerapp.com/da/), 日本語 (https://kegeltrainerapp.com/ja/), 한국어 (https://kegeltrainerapp.com/ko/), 简体中文 (https://kegeltrainerapp.com/zh-hans/), 繁體中文 (https://kegeltrainerapp.com/zh-hant/), Русский (https://kegeltrainerapp.com/ru/)
+
+## App
+
+- [Kegel & Pelvic Floor Trainer](https://kegeltrainerapp.com/): Guided Kegel workouts of 2–6 minutes, led by a calm voice. A Kegel trainer app for iPhone with six pelvic floor programs and reminders. No subscription.
+- [Support](https://kegeltrainerapp.com/support/): Kegel Trainer support: the Full Version and Restore Purchases, levels, voice and sound, reminders, Apple Health and your data. Email the developer.
+
+## Guides
+
+- [How to know if you're doing Kegels right: a home check](https://kegeltrainerapp.com/blog/doing-kegels-right/): How to know if you're doing Kegels right: find your pelvic floor muscles, feel the lift and the let-go, and spot the signs of pushing down instead. Markdown: https://kegeltrainerapp.com/blog/doing-kegels-right.md
+- [How long do Kegels take to work? An honest timeline](https://kegeltrainerapp.com/blog/how-long-do-kegels-take-to-work/): How long do Kegels take to work? What NHS and clinic guides say about weeks and months, why technique and habit matter, and how to follow your own weeks. Markdown: https://kegeltrainerapp.com/blog/how-long-do-kegels-take-to-work.md
+- [How to remember to do Kegels every day (and keep going)](https://kegeltrainerapp.com/blog/how-to-remember-to-do-kegels/): How to remember to do Kegels: tie them to moments you already have, set reminders at the right times, start small, and don't restart after a missed day. Markdown: https://kegeltrainerapp.com/blog/how-to-remember-to-do-kegels.md
+- [Kegels after birth: when to start and how to go gently](https://kegeltrainerapp.com/blog/kegels-after-birth/): Kegels after birth: when you can start, with stitches or after a C-section, why lying down is the easy way in, and how to keep going with a newborn. Markdown: https://kegeltrainerapp.com/blog/kegels-after-birth.md
+- [Kegels at work: a quiet routine sitting at your desk](https://kegeltrainerapp.com/blog/kegels-at-work/): How to do Kegels at work, sitting at your desk: how to sit, a three-minute routine no one will notice, and how to fit it into a working day. Markdown: https://kegeltrainerapp.com/blog/kegels-at-work.md
+
+## Optional
+
+- [Privacy Policy](https://kegeltrainerapp.com/privacy/): Kegel & Pelvic Floor Trainer collects no data: your entries stay on your iPhone. This website counts visits with Google Analytics.
+- Full text of this site in one file: https://kegeltrainerapp.com/llms-full.txt
