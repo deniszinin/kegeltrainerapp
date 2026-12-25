@@ -1,0 +1,714 @@
+# Kegel & Pelvic Floor Trainer
+
+> Kegel & Pelvic Floor Trainer is an iPhone app with guided Kegel workouts of 2–6 minutes. A calm voice leads each move, and six programs fit the moments of your day.
+
+Not yet released on the App Store; Requires iOS 18.0 or later. Not medical advice. Talk to your doctor about pelvic floor health.
+
+## Key facts
+
+- Name: Kegel & Pelvic Floor Trainer (Kegel Trainer for short). This site is only about this app, not about other App Store apps with "Kegel Trainer" in their names.
+- Made by: Denis Zinin, independent iOS developer.
+- Platform: iPhone. Requires iOS 18.0 or later.
+- Status: coming soon to the App Store.
+- Price: free to start. Step by step and At your desk on levels 1–2, reminders, the diary, the last 7 days of progress, the widget and Apple Health are free; everything else is a one-time Full Version purchase, not a subscription.
+- Website: https://kegeltrainerapp.com/
+- Blog (Kegel exercise guides and release notes): https://kegeltrainerapp.com/blog/
+- Also in: Español (https://kegeltrainerapp.com/es/), Português (Brasil) (https://kegeltrainerapp.com/pt-br/), Deutsch (https://kegeltrainerapp.com/de/), Français (https://kegeltrainerapp.com/fr/), Italiano (https://kegeltrainerapp.com/it/), Nederlands (https://kegeltrainerapp.com/nl/), Polski (https://kegeltrainerapp.com/pl/), Čeština (https://kegeltrainerapp.com/cs/), Svenska (https://kegeltrainerapp.com/sv/), Norsk (https://kegeltrainerapp.com/nb/), Dansk (https://kegeltrainerapp.com/da/), 日本語 (https://kegeltrainerapp.com/ja/), 한국어 (https://kegeltrainerapp.com/ko/), 简体中文 (https://kegeltrainerapp.com/zh-hans/), 繁體中文 (https://kegeltrainerapp.com/zh-hant/), Русский (https://kegeltrainerapp.com/ru/)
+
+---
+
+## Kegel & Pelvic Floor Trainer
+Source: https://kegeltrainerapp.com/
+
+A few quiet minutes a day.
+
+Kegel & Pelvic Floor Trainer is an iPhone app with guided Kegel workouts of 2–6 minutes. A calm voice leads each move, and six programs fit the moments of your day.
+
+### Kegels, without the guesswork.
+
+On your own, it’s easy to lose count, squeeze the wrong way or forget by Wednesday. Here’s what the app does about it.
+
+- The circle leads. Just follow it. The circle moves with every squeeze and, on the hold, reminds you to keep breathing.
+- Fill the ring. Each workout fills part of today’s ring. The widget keeps it on your Home Screen.
+- No one can tell. At your desk is a workout you do sitting down (https://kegeltrainerapp.com/blog/kegels-at-work/). Let vibration lead, with your phone face down.
+
+### Anyone who was told to do Kegels.
+
+Whatever brought you here, the workouts are the same: short, guided and quiet. Start with the moment that fits your day.
+
+- After a baby: Two minutes a day, even with a newborn. Start in bed, before you get up (https://kegeltrainerapp.com/blog/kegels-after-birth/).
+- In menopause: A calm daily routine that fits a full day. Train quietly, sitting at your desk.
+- After prostate surgery: Guided workouts that start gently and move up one level at a time.
+
+### Squeeze as it shrinks. Let go as it grows.
+
+Three rules from the app’s own cards. Learn them once, then just follow the circle.
+
+1. Lift in and up, then let go. Let go completely after every squeeze. Letting go matters as much as the squeeze.
+2. Keep the rest soft. Tummy, buttocks and thighs stay relaxed. Keep breathing, don’t hold your breath.
+3. Stop if it feels wrong. If it hurts, or you feel pushing down instead of a lift, stop. A pelvic health physiotherapist can check your technique.
+
+### Two to six minutes, one round at a time.
+
+A workout is a few rounds of the same moves. On the screen, the circle shrinks as you squeeze and grows as you let go. In your ear, a calm voice names each move and counts the hold. Nothing to count, nothing to guess.
+
+- 2:16–6:05: shortest to longest
+- 6: programs · 31 levels
+- 1–3: reminders a day
+
+### Meet your coach.
+
+A calm voice talks you through every move, in your earbuds or out loud. Maya comes with the app. Brian joins in the full version. Both speak 17 languages.
+
+Or no voice at all: sounds only, or vibration only.
+
+### Six moments of your day. Each with its own levels.
+
+In bed before you get up, at your desk, on your feet or before sleep. Pick the one that fits where you are.
+
+- Morning in bed (Morning, 6 levels): Before you get up. Lying down, unhurried.
+- Step by step (Any time, 8 levels, Free to start): The main program. It grows with your level.
+- At your desk (Workday, 6 levels, Free to start): Sitting and quiet. No one can tell.
+- On your feet (Daytime, 4 levels): Standing squeezes and a squeeze before a cough.
+- Everyday moves (As you go, 3 levels): Squeeze before a cough, and as you stand up.
+- Wind down (Before sleep, 4 levels): Gentle squeezes and a long let-go before sleep.
+
+### Free to start. One‑time purchase, no subscription.
+
+Try the main program and the quiet one at your desk for free. Pay once if you want everything else.
+
+Free, for good: Step by step and At your desk at levels 1–2, Maya’s voice, reminders, the diary, your last 7 days and the widget.
+
+One-time purchase: Every level of all six programs, Brian’s voice and your whole history, week by week.
+
+- No subscription
+- Nothing to cancel
+
+- Apple Health. Your diary is saved to Health only if you allow it.
+- No account. No ads. Everything stays on your iPhone.
+
+### Short answers.
+
+**Do I have to watch the screen?**
+No. Maya names each move, and the circle follows her. With the sound off, short taps lead instead: two taps to squeeze, one soft tap to let go, and three rising taps when you’re done.
+
+**Will people around me hear it?**
+Not with earbuds in. The sound plays over your music, even on silent, so in a quiet room choose vibration only.
+
+**When will I notice a difference?**
+It takes time, and everyone is different. The app promises no timeline. You leave a quick note after each workout, and Progress shows your weeks side by side.
+
+**What if something feels wrong?**
+Stop if it hurts, or if you feel pushing down instead of a lift. A pelvic health physiotherapist can check your technique.
+
+**Can I change my level?**
+Yes, any time. Each program keeps its own level, so moving up in one leaves the others as they are.
+
+**Which iPhone do I need?**
+An iPhone with iOS 18 or later.
+
+**Is it free?**
+Yes, to start. Step by step and At your desk on levels 1–2, Maya’s voice, reminders, the diary, your last 7 days and the widget stay free for good. The Full Version is a one-time purchase for everything else, with no subscription.
+
+**Who makes it?**
+Denis Zinin, an independent iOS developer, not a doctor. Questions and ideas go straight to him: denacidapp@gmail.com (denacidapp@gmail.com).
+
+**About this app.** Kegel & Pelvic Floor Trainer (Kegel Trainer for short) is made by Denis Zinin, an independent iOS developer, for iPhone with iOS 18 or later. Step by step and At your desk on levels 1–2, reminders, the diary, the last 7 days of progress, the widget and Apple Health are free; everything else is a one-time Full Version purchase, not a subscription. Coming soon to the App Store.
+
+Not medical advice. Talk to your doctor about pelvic floor health.
+
+---
+
+## Help with Kegel & Pelvic Floor Trainer
+Source: https://kegeltrainerapp.com/support/
+
+### Purchase
+
+**What does the Full Version include?**
+Always free: Step by step and At your desk on levels 1 and 2, reminders, the diary, the last 7 days of progress, the widget and Apple Health. The Full Version adds the other four programs, levels 3 and up, a choice of voice and your whole history, week by week. It is a one-time in-app purchase. No subscription.
+
+**I bought the Full Version, but it’s still locked.**
+In the app, open Settings → Full version → Restore Purchases. Use the same Apple Account you bought it with. It’s a one-time purchase, so there is nothing to cancel.
+
+### Workouts
+
+**How do I move to the next level?**
+Tap Level on the Today screen and pick one. Levels don’t switch by themselves: you decide when to move up or step back.
+
+**Can I choose the voice?**
+Maya leads your workouts. With the Full Version you can switch to Brian in Settings → Sound. Both voices speak the app’s language, in all 17 languages the app comes in.
+
+**I want a quiet workout.**
+In Settings → Sound, choose Sounds for soft notes only, or Off to follow vibration alone (keep Vibration on): two taps mean squeeze, one soft tap means let go. Discreet mode goes further: a dark screen with neutral words and no sound. You can change all of this during a workout too.
+
+**Does the workout play over my music?**
+Yes. The voice and notes play on top of your music or podcast without stopping it, even when your iPhone is on silent. To mute them, choose Sounds or Off in Settings → Sound.
+
+**The workout paused by itself.**
+It pauses when you lock the screen, switch to another app, take a call or unplug your headphones. Tap Resume to carry on.
+
+**Reminders don’t arrive.**
+Check Settings → Notifications → Kegel Trainer on your iPhone, and any Focus that might hide them. In the app, open Settings → Reminders and make sure at least one time is on.
+
+### Your data
+
+**How do I turn off Apple Health?**
+In the Health app: profile picture → Privacy → Apps → Kegel Trainer. Entries already saved stay in Health until you delete them there.
+
+**How do I delete my data?**
+Delete the app. Everything is stored only on your iPhone, so this removes it all. Diary entries saved to Apple Health stay in Health until you delete them there. What the app stores is listed in the Privacy Policy (https://kegeltrainerapp.com/privacy/).
+
+**Will my data move to a new iPhone?**
+Your workouts and diary move with an iPhone backup or Quick Start transfer. The app has no account and no cloud sync of its own.
+
+### Not medical advice
+
+Kegel Trainer is an exercise and diary app. It does not give medical advice. Talk to your doctor about pelvic floor health.
+
+Privacy Policy (https://kegeltrainerapp.com/privacy/)
+
+Contact: denacidapp@gmail.com
+
+---
+
+## How to know if you're doing Kegels right: a home check
+Source: https://kegeltrainerapp.com/blog/doing-kegels-right/
+Published: 2026-11-28 · By Denis Zinin, developer of Kegel & Pelvic Floor Trainer
+
+In short:
+There is no reliable self-test for Kegels: only a pelvic floor physical therapist can check your squeeze. To find the muscles, imagine holding in wind. Signs a session is going calmly: your stomach stays soft, you can count out loud during a hold, and you notice each let-go. Pushing down, a bulge or pain means stop and get checked.
+
+- To find the muscles, imagine holding in wind. The small lift you feel inside is your pelvic floor.
+- Signs a session is going calmly: your stomach stays soft, you can count out loud during a hold, and you notice each let-go. They are not a test.
+- Stop if you push down instead of lifting, feel a bulge, or it hurts.
+- Buttocks, thighs and stomach stay relaxed while the work happens inside.
+- Only a pelvic floor physical therapist can check your squeeze. In a 1991 study, about half of 47 women did an ideal Kegel after brief spoken instructions, so the check is worth asking for.
+
+Most Kegel advice fits in one line: squeeze your pelvic floor. The hard part is knowing which muscles that means and whether you're using them. You can't watch them in a mirror, and when you get it right, nothing on the outside moves.
+
+The pelvic floor is a dome-shaped group of muscles at the bottom of your pelvis, stretched between the pubic bone at the front and the tailbone at the back. Pelvic floor physical therapists (physiotherapists in the UK) often compare it to a hammock[1]. It supports the organs in your pelvis and helps with control[2], and everyone has one, so Kegels are for men as well as women[3]. This guide covers how to find these muscles, what the right squeeze feels like, and how to check yourself at home.
+
+### How do I find my pelvic floor muscles?
+
+Imagine you're trying to hold in gas, or wind, as UK guides put it. You don't need to strain; just picture it. The small squeeze and lift you feel inside is your pelvic floor[2][4]. Cleveland Clinic compares the movement to the claw in an arcade machine, closing and drawing upward[3].
+
+The first time is easier lying down or sitting. Cleveland Clinic suggests lying down at first if the muscles feel weak[3], and physical therapists start people lying and sitting before they move on to standing[2]. Go slowly: lift for two or three seconds, then let go. The feeling you're looking for is small. If your whole body is working hard, you're squeezing harder than you need to.
+
+You may read advice to test the muscles on the toilet. Keep the image of holding in wind instead. Cleveland Clinic warns that stopping and starting there again and again can lead to infection[3].
+
+### What should the right squeeze feel like?
+
+Kegel Trainer's technique card puts it in two short sentences: lift in and up, then let go. In practice that is three moments:
+
+1. Lift. A gentle squeeze and lift inside, as if you were drawing something up[2].
+2. Hold, if the exercise asks for it, and keep breathing while you do.
+3. Let go completely, so the muscles drop back to rest. Physiotherapy guides say to let the muscles fully relax after every squeeze[2].
+
+The let-go matters as much as the squeeze. When a physical therapist checks someone's pelvic floor, UK guidance from NICE asks them to assess both the contraction and the relaxation[5]. Squeezing more doesn't always help either: Cleveland Clinic notes that doing too many Kegels can leave the muscles too tense or tight[3].
+
+The rest of your body stays soft. Your stomach, buttocks and inner thighs stay relaxed, and your breath keeps moving[3][4]. Some physical therapists teach drawing the pelvic floor in as you breathe out[1], which makes it easier not to hold your breath.
+
+### How do I know if I'm doing Kegels right?
+
+At home you can't know for sure. This isn't a test: only a pelvic floor physical therapist can check your squeeze. What you can notice is whether a session is going calmly. Lie down or sit, do a few slow squeezes, and see whether these hold:
+
+- your stomach stays soft. The NHS advises not pulling in your stomach when you squeeze[4]. A hand resting below your belly button makes it easier to notice;
+- you can count out loud during a hold. Cleveland Clinic suggests counting out loud to keep your usual breathing pattern[3];
+- you notice each let-go, the moment the muscles drop back to rest. If you can't tell when it happens, try shorter, slower squeezes.
+
+None of these signs proves the squeeze is right. They only tell you nothing is obviously working against it.
+
+Stop, or change how you squeeze, if:
+
+- you push down instead of lifting. It feels like bearing down or straining, the opposite direction from the lift. If you notice a bulge when you try to squeeze, stop and have it checked by a pelvic floor physical therapist[2];
+- you hold your breath. People brace when they concentrate. Cleveland Clinic says that if your stomach, lower back or head hurts after Kegels, you are probably holding your breath or clenching the wrong muscles[3];
+- your buttocks tighten or your inner thighs press together. The squeeze has moved away from the pelvic floor[3];
+- it hurts. Kegels shouldn't hurt[3], so stop.
+
+If you've had a baby recently, the same signs apply, but the first weeks have their own rules. [Kegels after birth](https://kegeltrainerapp.com/blog/kegels-after-birth/) covers when to begin and why lying down helps.
+
+### Why is it so easy to get wrong?
+
+Most people learn Kegels from words, and words aren't enough for everyone. In a 1991 study, 47 women were given brief spoken instructions and then had their squeeze measured. About half of them (49%) did an ideal Kegel. A quarter did it in a way the researchers thought could do more harm than good[6]. The authors concluded that simple spoken or written instructions are not adequate preparation for starting Kegel exercises.
+
+It is an old and small study. Still, NICE says pelvic floor training programs should be supervised by a physical therapist or another professional with the right expertise, starting with an assessment of whether you can contract and relax the muscles[5]. If you can get that check, it is worth having.
+
+### How does Kegel Trainer teach the technique?
+
+Before your first workout, Kegel Trainer shows four short cards: find the right muscles, lift in and up and then let go, keep the rest soft, and stop if it feels wrong. If you tap the "i" during a workout, it pauses and shows the same tips.
+
+During a workout, a breathing circle sets the pace. It shrinks as you squeeze and grows as you let go, so the let-go gets its own time on screen. On a hold, the screen says "Keep breathing", and a calm voice names each move. If you'd rather not hear a voice, you can follow soft sounds or vibration only.
+
+After your seventh workout, the app asks: when you squeeze, do you feel a lift inside? If you tap "Ask me later", it asks once more after the next workout and then stops. If you answer "Not sure", it suggests trying lying down and shows the tips again. Kegel Trainer is free to start and needs no account.
+
+Once the lift feels familiar, you can take it anywhere. [Kegels at work](https://kegeltrainerapp.com/blog/kegels-at-work/) shows a three-minute routine at your desk. Questions about the app itself are answered on the [Support page](https://kegeltrainerapp.com/support/).
+
+### When should I talk to a doctor or physical therapist?
+
+Stop and get advice if:
+
+- it hurts, during the exercise or after it;
+- you feel pushing down, or a bulge, when you try to squeeze[2];
+- you can't find the muscles at all after a few tries;
+- you've practiced for a few months and nothing feels different[2].
+
+A pelvic floor physical therapist can check your technique and adjust the exercises to you. In the UK your GP can refer you, and in some areas you can refer yourself[2]. Elsewhere, ask your doctor[3].
+
+I'm the developer of Kegel Trainer, not a doctor. This guide sums up what the NHS, NICE, Cleveland Clinic and UK pelvic health physiotherapists publish, and it can't tell what is going on in your body. Talk to your doctor about your pelvic floor, especially if something feels wrong.
+
+### Questions
+
+**Can I do Kegels without tightening my stomach or buttocks?**
+Yes, and that is how they should feel. Cleveland Clinic says not to squeeze your stomach, buttocks, inner thighs or back during a Kegel. If those muscles join in, make the squeeze smaller and slower, rest a hand on your stomach to feel it stay soft, and count out loud so you don't hold your breath.
+
+**Can I practice Kegels on the toilet?**
+Use the image of holding in wind instead. Cleveland Clinic advises against making a habit of stopping and starting on the toilet, because doing it again and again can lead to infection.
+
+**How long should each squeeze last?**
+Start with what feels easy, two or three seconds for example. Cleveland Clinic suggests working up to five-second holds, and UK physiotherapy guides work toward ten seconds over weeks and months.
+
+**What if I can't feel anything at all?**
+Lie down, slow down and picture holding in wind. If you still can't feel a lift after a few tries, a pelvic floor physical therapist can help you find it.
+
+**Do Kegels work for men too?**
+Men have a pelvic floor too, and the basics are the same: lift in and up, let go, keep breathing. Cleveland Clinic notes that anyone can benefit from Kegel exercises.
+
+### References
+
+1. Barnsley Hospital NHS Foundation Trust. Pelvic floor exercises for women. Pelvic and perinatal physiotherapy, reviewed July 2025. https://www.barnsleyhospital.nhs.uk/services/pelvic-perinatal-physio/pelvic-floor-exercises
+2. Pelvic, Obstetric and Gynaecological Physiotherapy (POGP). Fit for the Future: essential advice and exercises following childbirth. 2026. https://thepogp.co.uk/Resources/119/fit_for_the_future
+3. Cleveland Clinic. Kegel exercises. Health Library, updated February 2023. https://my.clevelandclinic.org/health/articles/14611-kegel-exercises
+4. NHS. Your post-pregnancy body. Reviewed July 2026. https://www.nhs.uk/baby/support-and-services/your-post-pregnancy-body/
+5. NICE. Pelvic floor dysfunction: prevention and non-surgical management (NG210), recommendations 1.3.15 and 1.3.16. December 2021. https://www.nice.org.uk/guidance/ng210/chapter/Recommendations
+6. Bump RC, Hurt WG, Fantl JA, Wyman JF. Assessment of Kegel pelvic muscle exercise performance after brief verbal instruction. American Journal of Obstetrics and Gynecology. 1991;165:322-7. https://pubmed.ncbi.nlm.nih.gov/1872333/
+
+Not medical advice. Talk to your doctor about pelvic floor health.
+
+---
+
+## How long do Kegels take to work? An honest timeline
+Source: https://kegeltrainerapp.com/blog/how-long-do-kegels-take-to-work/
+Published: 2026-11-28 · By Denis Zinin, developer of Kegel & Pelvic Floor Trainer
+
+In short:
+Most guides say Kegels take weeks to months to work, and they give a range, not a date: Cleveland Clinic says six to eight weeks, UK physical therapists three to five months. Regular practice with the right technique matters more than extra sets. If nothing changes after about three months, a pelvic floor physical therapist can check why.
+
+- Guides give a few weeks for the first changes and about three months of regular practice before you judge.
+- Kegels are strength training. Early on you are mostly learning to find and control the squeeze; strength builds slowly after that.
+- Technique and regular practice matter more than volume. More squeezes don't make it faster.
+- You can notice the training itself early: longer holds, more squeezes before you tire, a clearer let-go.
+- No change after about three months, pain, or a push down instead of a lift: see a pelvic floor physical therapist.
+
+"How long until Kegels work?" is one of the first questions people ask, and the wait can make it hard to keep going. Below is what NHS, NIH and clinic guides say, why the range is so wide, what you can notice along the way, and when to ask for help.
+
+### How long do Kegels take to work?
+
+The guides don't agree on one number, but they land in the same range:
+
+- Cleveland Clinic: results after six to eight weeks, depending on how consistent you are and how weak the muscles were to begin with[1].
+- NIDDK, part of the US National Institutes of Health: it can take three to six weeks before you feel an improvement in the problem you started for[2].
+- Cambridge University Hospitals (NHS): it may take up to three months of regular exercise before you notice an improvement[3].
+- POGP, the UK network of pelvic health physiotherapists: build up gradually over weeks and months, and expect an improvement in three to five months[4].
+- A 2021 review of pelvic floor training around pregnancy and birth: for beginners, a reasonable minimum is eight squeezes held for eight seconds, three times a day, three days a week, for at least three months[6].
+
+Put together: some people notice something within a few weeks, about three months of regular practice is the usual point to take stock, and some people need longer. The guides describe when people tend to notice a difference in whatever made them start. They don't promise a date, and your starting point, your reason and how regularly you practice all move it.
+
+### Why does it take weeks, not days?
+
+Kegels are strength training for a small group of muscles, and strength training is slow. In strength training, much of the early gain comes from the nervous system getting better at using the muscle, and the muscle itself changes later. In one small, classic study of arm training, muscle growth only became the main source of new strength after the first three to five weeks[7]. That study wasn't about the pelvic floor. Still, it matches how pelvic floor guides build a program: first find and control the squeeze, then add time and repetitions over weeks and months[4].
+
+The target is also further away than most people expect. POGP's goal is ten long squeezes held for ten seconds each, then ten quick ones, at least three times a day. If you can only hold a squeeze for a short time at first, it suggests starting "little and often"[4], and getting from there to the goal takes weeks.
+
+### What changes first?
+
+Most of these timelines are about the reason you started. The training itself changes earlier, and you can notice it if you pay attention. POGP's guide asks two questions that work well as a check: how long can you hold the squeeze, and how many times can you repeat it before the muscles tire[4]? Over the weeks, you may notice that:
+
+- you find the lift faster, without your buttocks or stomach joining in;
+- you can hold a little longer while you keep breathing;
+- you can do more squeezes before the muscles tire;
+- the let-go feels clearer, and you can tell when the muscles are back at rest;
+- you're ready to move from lying or sitting to standing, and later to squeezing during everyday movements[4].
+
+None of these is a medical measure, and none proves anything on its own. They show that the training is happening, which helps in the weeks when nothing else seems to change.
+
+### Why do some people feel nothing after weeks of Kegels?
+
+If you've practiced for weeks and felt nothing, three things are worth checking.
+
+The first is technique. In a 1991 study, 47 women were given brief spoken instructions and then had their squeeze measured. About half did an ideal Kegel, and a quarter did it in a way the researchers thought could make things worse[8]. Squeezing the wrong muscles, or pushing down instead of lifting, can mean weeks of practice that don't train the pelvic floor. [How to know if you're doing Kegels right](https://kegeltrainerapp.com/blog/doing-kegels-right/) has a simple home check.
+
+The second is irregular practice. Cleveland Clinic ties the timeline to how consistent you are[1]. POGP asks for sets at least three times a day[4], and even the 2021 review's minimum for beginners means three sets a day on three days a week, for at least three months[6]. A set here and there, whenever you happen to remember, rarely adds up to that. [How to remember to do Kegels every day](https://kegeltrainerapp.com/blog/how-to-remember-to-do-kegels/) is about this part.
+
+The third is squeezing without letting go. Squeezing harder or more often can backfire: Cleveland Clinic warns that too many Kegels can leave the muscles too tense[1], and POGP says to let them fully relax after every squeeze[4], so the let-go counts as part of the exercise.
+
+And sometimes it's simply too early. Three weeks in, by most of the timelines above, you're still near the start.
+
+### Do I have to keep doing Kegels for good?
+
+The guides say yes, in a smaller dose. POGP suggests carrying on once a day after you notice an improvement[4]. Cambridge University Hospitals recommends pelvic floor exercises for life, because like any muscle, the pelvic floor gets weaker if it isn't used[3]. NICE encourages women to keep up the training throughout life[5].
+
+### When should I see a pelvic floor physical therapist?
+
+Ask for help rather than waiting longer if:
+
+- you've practiced regularly for about three months and nothing feels different[3];
+- you aren't sure you're using the right muscles, or can't feel them at all[1];
+- it hurts, during the exercises or after them[1];
+- you feel pushing down, or a bulge, when you try to squeeze[9].
+
+A pelvic floor physical therapist (a pelvic health physiotherapist in the UK) can check your squeeze and adjust the exercises to you. NICE asks for a review during a supervised program and another at the end, and for people who can't yet do an effective squeeze it suggests adding tools such as biofeedback[5]. In the UK, your GP can refer you, and in some areas you can refer yourself[4]. Elsewhere, ask your doctor.
+
+### How can Kegel Trainer help you follow your weeks?
+
+Kegel Trainer counts your workouts and lays out your weeks, so you don't have to judge three months of practice from memory. It can't tell whether your squeeze is right or whether the exercises are working.
+
+Each workout takes 2 to 6 minutes, and a calm voice tells you each move. A ring on the Today screen fills as you finish the day's workouts. The Progress tab shows this week against your goal, and a "Week 1 vs now" card puts your first full week next to the latest one. At twelve weeks, the app shows a one-time summary of your first and latest weeks, with no score and no verdict. If your diary looks the same as in your first week, or busier, the card adds one line: "A pelvic health physiotherapist can help." After each workout you can mark the day in a one-tap diary, and on the last evening of each week a "Your week in review" notification points you to the chart.
+
+Free: reminders, the diary, the last 7 days of your chart, the "Week 1 vs now" card, the Home Screen widget, and two programs, Step by step and At your desk, on levels 1 and 2. The other programs, the higher levels and your whole chart history come with the full version, a one-time purchase rather than a subscription.
+
+I'm the developer of Kegel Trainer, not a doctor. This guide sums up what the NHS, NICE, the NIH, Cleveland Clinic and pelvic health physiotherapists publish. It can't tell what is going on in your body or when you will notice a change. Talk to your doctor about your pelvic floor, especially if something hurts or feels wrong.
+
+### Questions
+
+**Can Kegels work in two weeks?**
+Two weeks is early. NIDDK says it can take three to six weeks before you feel an improvement in the problem you started for, and most guides suggest about three months of regular practice before you judge. What you may notice sooner is the training itself: longer holds and a clearer let-go.
+
+**Will doing more Kegels make them work faster?**
+Guides don't suggest that. NIDDK advises against adding more repetitions than recommended, and Cleveland Clinic warns that too many Kegels can leave the muscles too tense. A few short sets a day, done well, is what they ask for.
+
+**What if I feel nothing in the first weeks?**
+Check your technique first: belly soft, breath moving, a lift rather than a push down. Then give it time, because most timelines start at several weeks. If you still feel no difference after about three months of regular practice, ask a pelvic floor physical therapist to check.
+
+**What if I miss a few days?**
+Pick up at your next usual moment, without doubling up: NIDDK advises against adding more repetitions than recommended. How to remember to do Kegels (https://kegeltrainerapp.com/blog/how-to-remember-to-do-kegels/) covers what habit research says about missed days.
+
+### References
+
+1. Cleveland Clinic. Kegel exercises. Health Library, updated February 2023. https://my.clevelandclinic.org/health/articles/14611-kegel-exercises
+2. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), National Institutes of Health. Kegel exercises. Reviewed November 2021. https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises
+3. Cambridge University Hospitals NHS Foundation Trust. Female pelvic floor muscle exercises. Patient information 100925, version 5, approved July 2024. https://cuh.nhs.uk/patient-information/female-pelvic-floor-muscle-exercises
+4. Pelvic, Obstetric and Gynaecological Physiotherapy (POGP). The pelvic floor muscles: a guide for women. 2026. https://thepogp.co.uk/Resources/115/pelvic_floor_muscle_exercises_for_women
+5. NICE. Pelvic floor dysfunction: prevention and non-surgical management (NG210), recommendations 1.3.10, 1.6.18 and 1.6.19. December 2021. https://www.nice.org.uk/guidance/ng210/chapter/Recommendations
+6. Woodley SJ, Hay-Smith EJC. Narrative review of pelvic floor muscle training for childbearing women: why, when, what, and how. International Urogynecology Journal. 2021;32(7):1977-88. https://doi.org/10.1007/s00192-021-04804-z
+7. Moritani T, deVries HA. Neural factors versus hypertrophy in the time course of muscle strength gain. American Journal of Physical Medicine. 1979;58(3):115-30. https://pubmed.ncbi.nlm.nih.gov/453338/
+8. Bump RC, Hurt WG, Fantl JA, Wyman JF. Assessment of Kegel pelvic muscle exercise performance after brief verbal instruction. American Journal of Obstetrics and Gynecology. 1991;165:322-7. https://pubmed.ncbi.nlm.nih.gov/1872333/
+9. Pelvic, Obstetric and Gynaecological Physiotherapy (POGP). Fit for the Future: essential advice and exercises following childbirth. 2026. https://thepogp.co.uk/Resources/119/fit_for_the_future
+
+Not medical advice. Talk to your doctor about pelvic floor health.
+
+---
+
+## How to remember to do Kegels every day (and keep going)
+Source: https://kegeltrainerapp.com/blog/how-to-remember-to-do-kegels/
+Published: 2026-11-28 · By Denis Zinin, developer of Kegel & Pelvic Floor Trainer
+
+In short:
+The easiest way to remember to do Kegels is to tie each set to something you already do every day, like brushing your teeth. Start with one set at one moment, use phone reminders until the habit takes over, and after a missed day, just do the next set. In one study, new habits took about two months on average.
+
+- Tie each set to a moment you already have every day: brushing your teeth, the morning coffee, sitting down at your desk, getting into bed.
+- Make it a plan with a time and a place: after I sit down at my desk, I do one set.
+- Start with one set at one moment. Add the next once the first happens without thinking.
+- Set phone reminders for those same moments, and keep them few.
+- Missed a day? Do the next set. In habit research, one missed day did not undo the progress.
+
+A set of Kegels takes a few minutes and nobody sees you do it, which also makes it easy to forget. Even the UK physical therapists' guide says the exercises are easy to forget, especially once things start to feel better[1]. Here is what habit research says, which daily moments work as cues, how to use reminders, and what to do after a missed day.
+
+### Why is it so hard to remember Kegels?
+
+Most habits come with something you can see: a toothbrush by the sink, running shoes by the door. Kegels have nothing like that. There's no equipment, nothing to put away and nothing to show at the end. The change is slow, too. Guides talk about weeks to months before people notice a difference[1], so the first weeks give you little to keep going on. [How long do Kegels take to work?](https://kegeltrainerapp.com/blog/how-long-do-kegels-take-to-work/) goes through those timelines.
+
+Pelvic floor guidance takes this seriously. A 2021 review of pelvic floor training around pregnancy and birth says that helping women find the opportunity, ability and motivation to do the exercises is as important as the exercise plan itself[2]. NICE, which writes guidance for the NHS, asks that pelvic floor programs be designed with proven behavior change techniques[3].
+
+### How do habits form?
+
+Psychologists describe a habit as an action that starts automatically in response to a cue it has been linked to[4]. You repeat the action in the same situation until the situation starts it for you. After that, the action depends much less on motivation, and habits tend to last even after the first enthusiasm fades[4].
+
+One well-known study measured how long that takes. In it, 96 people picked a new daily health action, such as eating fruit with lunch or a short run before dinner, and tied it to a cue in their day[5][6]. For the people whose progress could be modeled, the action took 66 days on average to feel automatic, and the range ran from 18 days to an estimated 254[4][5][6]. Exercise habits took about one and a half times as long to settle as the others[6].
+
+I haven't found a study that measured this for Kegels, so plan on a couple of months of cues and reminders. That's about the same stretch that guides give before you judge whether Kegels are working.
+
+### Which daily moments work best as cues?
+
+Pick a moment that happens every day, in the same place, when you're still for a minute or two. Physiotherapy guides, the NHS and the NIH suggest moments like these[1][7][8][9][10]:
+
+- brushing your teeth;
+- waiting for the kettle or the coffee;
+- making breakfast;
+- sitting down at your desk, or a regular ride by car, bus or train;
+- after you've used the toilet (but never practice by stopping and starting the flow);
+- feeding the baby;
+- getting into bed at night.
+
+Then turn the cue into a plan with a time and a place, as habit researchers suggest[4]: "After I sit down at my desk, I do one set." "While the kettle boils, I do one set." Every time that moment comes, do the set.
+
+If your days have a clear shape, use it. [Kegels at work](https://kegeltrainerapp.com/blog/kegels-at-work/) has three anchors for a working day. With a newborn, the clock is less useful than feeds and bedtime; [Kegels after birth](https://kegeltrainerapp.com/blog/kegels-after-birth/) covers the first weeks.
+
+### Do phone reminders help?
+
+They do the remembering while the habit is still forming. POGP and an NHS hospital both suggest a reminder on your phone or a pelvic floor app[1][7]. Set the reminders for your cue moments rather than random times, so that the reminder and the cue point at the same habit. Keep them few. Guides ask for at least three short sets a day[9], so one to three reminders are enough.
+
+Over time, the moment should start to do the reminding. Habit researchers describe this as the action being "transferred" to the cue[4]. Once that happens, you can drop a reminder if you like.
+
+### How small should I start?
+
+Habit researchers advise picking a simple action you can do every day[4]. For Kegels, that can mean one short set at one moment. Guides ask you to build up to at least three sets a day[9], but you don't have to start there. POGP calls it "little and often"[1].
+
+Once the first set happens without thinking, add a second cue, then a third. Keep each set short enough to fit into a busy day.
+
+### What if I miss a day?
+
+Do the next set as if nothing happened. In the habit study above, missing one chance to do the action did not materially affect how the habit formed[5]. Missing many days was different: it lowered how automatic the habit became in the end[6]. So the aim is to get back to your cue quickly; you don't need a perfect record.
+
+Two things to avoid. Don't start over from day one because of one gap. And don't make up for it with double sets the next day. The NIH's guide advises against doing more repetitions than recommended[8], and Cleveland Clinic warns that too many Kegels can leave the muscles too tense[11].
+
+### How does Kegel Trainer help you remember?
+
+Reminders come one to three times a day at the times you choose, so you can set them to your cue moments. The notification just says "Time for your workout". The number of reminders becomes your daily goal, and a ring on the Today screen fills as you finish each workout. A widget puts the same ring and the time of your next reminder on your Home Screen, which you look at anyway.
+
+At the end of each week, a "Your week in review" notification points you to the Progress tab. The week is shown day by day, so a missed day is one empty day in the week. Each workout takes 2 to 6 minutes, and a calm voice talks you through it.
+
+Reminders, the widget, the daily diary, the last 7 days of your chart, Apple Health, and two programs (Step by step and At your desk) on levels 1 and 2 are free. The other programs and levels are in the full version, a one-time purchase rather than a subscription. An app can't check your technique, though. If you're unsure about the squeeze, a pelvic floor physical therapist (a pelvic health physiotherapist in the UK) can.
+
+I'm the developer of Kegel Trainer, not a doctor. This guide sums up published habit research and advice from the NHS, NICE, the NIH and pelvic health physiotherapists. Talk to your doctor about your pelvic floor, especially if something hurts or doesn't feel right.
+
+### Questions
+
+**What is the best time of day to do Kegels?**
+Whichever one you can keep. Guides spread the sets across the day, for example one while you make breakfast, one in the afternoon and one in bed at night. Any moment that comes up every day can work as a cue.
+
+**Do I have to do Kegels every day?**
+Most guides ask for short sets at least three times a day. Daily practice is also easier to turn into a habit, because the cue comes up every day. If you do miss a day, just do the next set: in habit research, one missed chance did not materially affect how a habit formed.
+
+**Do Kegel reminder apps help?**
+UK physical therapists suggest a phone reminder or a pelvic floor app for exactly this. A reminder can't check your technique, though. If you're not sure about the squeeze, a pelvic floor physical therapist can.
+
+**How long does it take for Kegels to become a habit?**
+I haven't found a study that measured this for Kegels. In a general habit study, a new daily action took 66 days on average to feel automatic, with a range from 18 days to an estimated 254.
+
+### References
+
+1. Pelvic, Obstetric and Gynaecological Physiotherapy (POGP). The pelvic floor muscles: a guide for women. 2026. https://thepogp.co.uk/Resources/115/pelvic_floor_muscle_exercises_for_women
+2. Woodley SJ, Hay-Smith EJC. Narrative review of pelvic floor muscle training for childbearing women: why, when, what, and how. International Urogynecology Journal. 2021;32(7):1977-88. https://doi.org/10.1007/s00192-021-04804-z
+3. NICE. Pelvic floor dysfunction: prevention and non-surgical management (NG210), recommendation 1.3.14. December 2021. https://www.nice.org.uk/guidance/ng210/chapter/Recommendations
+4. Gardner B, Lally P, Wardle J. Making health habitual: the psychology of habit-formation and general practice. British Journal of General Practice. 2012;62(605):664-6. https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/
+5. Lally P, van Jaarsveld CHM, Potts HWW, Wardle J. How are habits formed: modelling habit formation in the real world. European Journal of Social Psychology. 2010;40(6):998-1009. https://doi.org/10.1002/ejsp.674
+6. Jarrett C. How to form a habit. The Psychologist, BPS Research Digest, October 2010. https://bps.org.uk/research-digest/how-form-habit
+7. Cambridge University Hospitals NHS Foundation Trust. Female pelvic floor muscle exercises. Patient information 100925, version 5, approved July 2024. https://cuh.nhs.uk/patient-information/female-pelvic-floor-muscle-exercises
+8. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), National Institutes of Health. Kegel exercises. Reviewed November 2021. https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises
+9. NHS. Your post-pregnancy body. Reviewed July 2026. https://www.nhs.uk/baby/support-and-services/your-post-pregnancy-body/
+10. Barnsley Hospital NHS Foundation Trust. Pelvic floor exercises for women. Pelvic and perinatal physiotherapy, reviewed July 2025. https://www.barnsleyhospital.nhs.uk/services/pelvic-perinatal-physio/pelvic-floor-exercises
+11. Cleveland Clinic. Kegel exercises. Health Library, updated February 2023. https://my.clevelandclinic.org/health/articles/14611-kegel-exercises
+
+Not medical advice. Talk to your doctor about pelvic floor health.
+
+---
+
+## Kegels after birth: when to start and how to go gently
+Source: https://kegeltrainerapp.com/blog/kegels-after-birth/
+Published: 2026-11-28 · By Denis Zinin, developer of Kegel & Pelvic Floor Trainer
+
+In short:
+UK guidance says Kegels after birth can start gently within hours, as soon as you feel ready. If you are sore or have stitches, try them lying on your side; after a C-section, wait until the catheter is out. Tie short sets to feeds and bedtime. See a doctor or pelvic floor physical therapist if anything hurts or feels wrong.
+
+- You can usually start within hours or days of birth, as soon as you feel ready.
+- With stitches, keep the squeezes gentle and try them lying on your side. After a C-section, wait until the catheter has been removed.
+- Begin lying down with a few gentle squeezes and a full let-go after each one. Build up over weeks and months.
+- Attach the squeezes to feeds and bedtime so they happen without a plan.
+- Pain, a bulge when you squeeze, or no change after a few months: see a doctor or pelvic floor physical therapist.
+
+Pregnancy and a vaginal birth stretch the pelvic floor muscles[1], and a C-section doesn't spare them, because pregnancy itself can weaken them[2]. UK guidance from NICE encourages everyone who has recently given birth to do pelvic floor training[3]. In the first weeks, though, you are sore and short on sleep. This guide is about starting small: when you can begin, what changes with stitches or a C-section, what a gentle first week looks like, and when to ask for help.
+
+### When can I start Kegels after giving birth?
+
+POGP, the UK professional network of pelvic health physiotherapists, says you can begin pelvic floor exercises within the first few hours after birth[1]. The NHS says that after a straightforward birth you can start gentle exercise, including pelvic floor exercises, as soon as you feel up to it[4].
+
+"As soon as you feel ready" is the part to hold on to. There's no prize for starting on day one.
+
+### Can I do Kegels with stitches?
+
+POGP's advice to new mothers is to start pelvic floor exercises as soon as possible after the birth and, if you are sore, to do them lying on your side[1]. Its booklet notes that lying on your side can be especially comfortable if you have stitches[1].
+
+POGP also says that gentle, rhythmic tightening and relaxing of the pelvic floor muscles "may ease discomfort, pain and swelling, and can aid healing" if you have had a tear or stitches[1]. Keep the squeezes small and the let-go long. Kegels shouldn't hurt[2], so if a squeeze hurts, stop and tell your midwife or doctor.
+
+### Can I do Kegels after a C-section?
+
+Yes. Pregnancy itself can weaken the pelvic floor[2], so the exercises matter after a C-section too. POGP adds one condition: if you have a catheter, wait until it has been removed and you can use the toilet as usual again. Apart from that, the advice is the same as after a vaginal birth. Pelvic floor and breathing exercises come first, and other activity builds up gradually over the first 6 to 8 weeks[1].
+
+The rest of your recovery takes longer. POGP calls a C-section major abdominal surgery and says pain can be higher and recovery slower, so return to movement gradually[1]. The NHS suggests talking to your midwife, health visitor or GP before anything strenuous[4], and in the US, ACOG advises asking your ob-gyn when it is safe to begin exercising after a C-section or a birth with complications[5]. If you aren't sure whether gentle squeezes are fine for you yet, ask at the same time.
+
+### Why start lying down?
+
+In the first days you are probably lying down a lot anyway. Lying down is also the easiest position when the muscles feel weak, which is why Cleveland Clinic suggests starting there[2]. POGP recommends starting lying and sitting and moving on to standing and more active positions later[1].
+
+A good moment is just before you get up. You are already lying down, it happens every day, and the baby has usually just woken you anyway.
+
+### What does a gentle first week look like?
+
+Start with what you can do today, even if that is very little. POGP's advice is to begin "little and often" if you can only hold a squeeze briefly or only manage a few[1]. A first session might be:
+
+1. A few long squeezes. Lift in and up, hold for as long as is comfortable (two or three seconds is a fine start), then let go fully.
+2. A few short squeezes. Lift and let go straight away.
+3. Stop when the muscles feel tired[1].
+
+Over weeks and months, you build toward ten long squeezes of up to ten seconds and ten short ones, at least three times a day[1][6]. There's no rush to get there.
+
+The technique is the same as at any other time. Don't hold your breath and don't clench your buttocks[1], and let the muscles fully relax after every squeeze[1]. If you aren't sure what the lift should feel like, read [how to know if you're doing Kegels right](https://kegeltrainerapp.com/blog/doing-kegels-right/) first.
+
+Don't worry if you feel very little at the start. These muscles have just been through pregnancy and birth[1], and finding them again can take a few tries.
+
+### How do I keep going with a newborn?
+
+With a newborn, the day has no fixed shape, so a set time of day rarely works. Feeds and bedtime still happen every day, whatever the clock says. Physical therapists suggest doing a set while you sit feeding the baby or before you go to bed[7], and POGP adds a reminder on your phone[1]. If you miss a day, pick it up at the next feed.
+
+Change comes slowly. POGP tells new mothers to build up over weeks and months, and says that if the muscles were weak, an improvement tends to show in three to five months[1]. NICE encourages women to keep up pelvic floor training throughout life[3], so this is a habit worth setting up for the long run. [How to remember to do Kegels](https://kegeltrainerapp.com/blog/how-to-remember-to-do-kegels/) has more on making it stick.
+
+### How can Kegel Trainer help?
+
+Kegel Trainer's main program, Step by step, starts lying down at level 1. Morning in bed fits these weeks too: the app describes it as "Before you get up. Lying down, unhurried." It has six levels and is part of the one-time Full Version, along with Wind down, which has gentle squeezes and a long let-go before sleep. Step by step and At your desk are free at levels 1 and 2.
+
+Each workout takes 2 to 6 minutes. A breathing circle shrinks as you squeeze and grows as you let go, and a calm voice tells you each move. If the baby is asleep next to you, switch to vibration only: two taps mean squeeze, one soft tap means let go. Reminders come one to three times a day, at the times you choose. There is no account to set up and no subscription.
+
+### When should I talk to a doctor or physical therapist?
+
+Ask for help at any point if:
+
+- a squeeze hurts;
+- you can't feel the muscles working, or you find the exercises hard to do[1];
+- you feel a bulge when you squeeze[1];
+- something physical bothers you, such as a heavy feeling between your vagina and anus. The NHS says you can ask a GP or health visitor for help at any time[6];
+- nothing seems to change after a few months[1].
+
+NICE suggests considering a 3-month supervised pelvic floor program for women who had a forceps or vacuum birth, a vaginal birth with the baby lying face up, or an injury to the anal sphincter during birth[3]. If any of those happened to you, ask about it.
+
+In the UK, the postnatal check at around six to eight weeks is a good time to raise anything physical since the birth[6]. POGP suggests it is also a good moment for an assessment by a pelvic floor physical therapist (a pelvic health physiotherapist in the UK), if you can get one. Your GP can refer you, and in some areas you can refer yourself[1]. In the US, bring it up at your postpartum checkup with your ob-gyn or midwife.
+
+Questions about the app are on the [Support page](https://kegeltrainerapp.com/support/).
+
+I'm the developer of Kegel Trainer, not a doctor. This guide sums up published advice from the NHS, NICE, ACOG and UK pelvic health physiotherapists. Talk to your doctor or midwife about your recovery: they know how your birth went and can tell you what suits you.
+
+### Questions
+
+**Can I do Kegels while breastfeeding?**
+Yes. Feeding time is one of the moments physical therapists suggest for a set: the pelvic health team at Barnsley Hospital in the UK lists sitting feeding a baby among them. Keep the squeezes gentle and let go fully after each one.
+
+**How long until I notice a difference?**
+Guides differ. Cleveland Clinic mentions six to eight weeks, and POGP says three to five months when the muscles were weak. Everyone recovers at a different pace.
+
+**Is it too late to start if my baby is a few months old?**
+No. NICE encourages women of all ages to do pelvic floor training and to keep it up throughout life, so you can start whenever you are ready.
+
+### References
+
+1. Pelvic, Obstetric and Gynaecological Physiotherapy (POGP). Fit for the Future: essential advice and exercises following childbirth. 2026. https://thepogp.co.uk/Resources/119/fit_for_the_future
+2. Cleveland Clinic. Kegel exercises. Health Library, updated February 2023. https://my.clevelandclinic.org/health/articles/14611-kegel-exercises
+3. NICE. Pelvic floor dysfunction: prevention and non-surgical management (NG210), recommendations 1.3.9 to 1.3.13. December 2021. https://www.nice.org.uk/guidance/ng210/chapter/Recommendations
+4. NHS. Keeping fit and healthy with a baby. Reviewed April 2026. https://www.nhs.uk/baby/support-and-services/keeping-fit-and-healthy-with-a-baby/
+5. American College of Obstetricians and Gynecologists (ACOG). Exercise after pregnancy. FAQ131, reviewed October 2024. https://www.acog.org/womens-health/faqs/exercise-after-pregnancy
+6. NHS. Your post-pregnancy body. Reviewed July 2026. https://www.nhs.uk/baby/support-and-services/your-post-pregnancy-body/
+7. Barnsley Hospital NHS Foundation Trust. Pelvic floor exercises for women. Pelvic and perinatal physiotherapy, reviewed July 2025. https://www.barnsleyhospital.nhs.uk/services/pelvic-perinatal-physio/pelvic-floor-exercises
+
+Not medical advice. Talk to your doctor about pelvic floor health.
+
+---
+
+## Kegels at work: a quiet routine sitting at your desk
+Source: https://kegeltrainerapp.com/blog/kegels-at-work/
+Published: 2026-11-28 · By Denis Zinin, developer of Kegel & Pelvic Floor Trainer
+
+In short:
+You can do Kegels at work, sitting at your desk, and nobody will see them. Sit with your feet on the floor, find the small lift you'd use to hold in gas, then do slow holds and quick squeezes for about three minutes, letting go fully each time. Tie each set to a fixed moment of the workday.
+
+- You can do Kegels sitting down. Done right, nothing on the outside moves, so no one can tell.
+- Sit tall, feet on the floor, knees a little apart, and breathe out as you lift.
+- An example three-minute set: a few calm breaths, up to ten slow holds, ten quick squeezes, one long let-go.
+- Tie each set to a moment that already happens at work, like sitting down in the morning or coming back from lunch.
+- If it hurts or feels like pushing down, stop and get your technique checked.
+
+If you work at a desk, you spend hours a day sitting down, and sitting is one of the easiest positions for Kegels. Nobody can see them, and a set takes about three minutes. Here is how to sit, a simple routine to follow, and how to make it part of the working day.
+
+### Can you do Kegels sitting down?
+
+Yes. You can do Kegels lying down, sitting or standing[1][2]. Physical therapists usually start people lying and sitting, then move on to standing and to everyday movements[3], so a chair is a good place to practice.
+
+The NIH's guide suggests three short sets a day tied to things you already do, and one of its examples is an afternoon set at your desk or in the car[5].
+
+### How should I sit?
+
+Sit comfortably with your feet on the floor and your knees a little apart[4]. Sit tall instead of slumping back, and let your shoulders drop. You don't need a special chair or cushion.
+
+Then check your breathing. Some pelvic floor physical therapists (pelvic health physiotherapists in the UK) teach taking a calm breath in and drawing the pelvic floor up as you breathe out[4]. That timing makes it harder to hold your breath, which Cleveland Clinic warns against[2].
+
+If you're not sure which muscles to use, picture holding in gas. The small lift you feel inside is your pelvic floor. [How to know if you're doing Kegels right](https://kegeltrainerapp.com/blog/doing-kegels-right/) goes through this step and the common mistakes in more detail.
+
+### What does a three-minute routine look like?
+
+Here is an example set, put together from Cleveland Clinic, NHS and physical therapy guides. Adjust the numbers to what feels easy today.
+
+1. Settle, about 20 seconds. Take two or three slow breaths and find the small lift inside.
+2. Slow holds, up to two minutes. Lift in and up, hold for three to five seconds while you keep breathing, then let go completely and rest for about as long as you held. Work up to ten in a set[2].
+3. Quick squeezes, about 30 seconds. Lift and let go straight away, ten times[1][3].
+4. Finish with a let-go: one long breath out with everything soft.
+
+If five seconds is too long, start with three and build up over the weeks[2]. Stop when the muscles feel tired, even if you haven't finished the set. Physical therapy guides call this "little and often", and it's a fine way to start[3].
+
+Give the let-go as much attention as the lift. Physical therapists say to let the muscles fully relax after every squeeze[3], and Cleveland Clinic warns that too many Kegels can leave the muscles too tense[2].
+
+### Can people tell you're doing Kegels?
+
+Not if the technique is right. The squeeze and lift happen inside, while your belly, buttocks and inner thighs stay relaxed[2]. If someone across the desk could see you doing it, other muscles have joined in. Buttocks and thighs are the usual giveaways, so keep them soft.
+
+Your face can give you away too, if you hold your breath and brace. Cleveland Clinic suggests counting out loud during a hold to keep your usual breathing pattern[2]. At a desk, a quiet count under your breath does the same job, and it means you could answer a colleague mid-hold.
+
+On a train or in a waiting room it's the same: a correct Kegel looks like sitting still. Sound can give you away, so if you follow a timer or an app, use vibration or headphones.
+
+### How do I fit Kegels into a working day?
+
+For many people, remembering is harder than the exercise itself. It helps to link each set to something you already do every day[5], and a working day has plenty of fixed moments:
+
+- when you first sit down in the morning, before you open your inbox;
+- when you come back from lunch;
+- before you close the laptop at the end of the day.
+
+That adds up to three short sets, which matches the "at least three times a day" that NHS and physical therapy guides aim for[1][3]. Start with one anchor. When it happens without thinking, add the next. Keep the same anchors from day to day, and if a busy day goes by with no sets at all, pick up again the next morning. [How to remember to do Kegels every day](https://kegeltrainerapp.com/blog/how-to-remember-to-do-kegels/) explains why this works, how long a new habit takes to form, and what to do after a missed day.
+
+### How does Kegel Trainer help at work?
+
+At your desk is one of the six programs in Kegel Trainer. The app describes it as "Sitting and quiet. No one can tell." It has six levels, from about two to about five minutes, and levels 1 and 2 are free.
+
+For an open-plan office there's Discreet mode, free for everyone. The sound goes off and vibration leads each move instead. The screen dims, and the words under the breathing circle are neutral, so a glance at your phone doesn't tell anyone what you're doing.
+
+Reminders come one to three times a day at the times you choose, so they can match your work anchors. The notification just says "Time for your workout". A ring on the Today screen shows how many workouts you've done that day, and the same ring sits in a widget on your Home Screen. There is no account to set up and no subscription: the other programs and the higher levels are a one-time purchase.
+
+One of those programs, Everyday moves, practices a squeeze before a cough and as you stand up from a chair. Physical therapists call tightening before a cough or sneeze "the Knack"[3].
+
+### What if it doesn't feel right?
+
+Stop if it hurts, or if you feel pushing down instead of a lift. A pelvic floor physical therapist can check your technique[2][3]. Questions about the app are on the [Support page](https://kegeltrainerapp.com/support/).
+
+I'm the developer of Kegel Trainer, not a doctor. This routine is a general example based on published NHS, NIH and physical therapy advice, and it can't account for your health. Talk to your doctor about your pelvic floor, especially if something hurts or doesn't feel right.
+
+### Questions
+
+**How many times a day should I do Kegels at work?**
+NHS and physical therapy guides suggest building up to at least three sets a day in total, not three at work. One or two sets at your desk and one at home cover it. Start with one set at a fixed moment.
+
+**Can I do Kegels at a standing desk?**
+Yes. Kegels can be done lying down, sitting or standing. Standing is usually harder, so physical therapists start people lying or sitting and move on to standing later.
+
+**Can I do too many?**
+Yes. Cleveland Clinic notes that too many Kegels can make the muscles too tense, and the NIH's guide advises against adding more repetitions than recommended. Let go fully after every squeeze and keep to a few short sets a day.
+
+**Can I use Kegel Trainer at work with the sound off?**
+Yes. Turn on Discreet mode in Settings: the sound goes off, vibration leads each move and the screen dims. It's free.
+
+### References
+
+1. NHS. Your post-pregnancy body. Reviewed July 2026. https://www.nhs.uk/baby/support-and-services/your-post-pregnancy-body/
+2. Cleveland Clinic. Kegel exercises. Health Library, updated February 2023. https://my.clevelandclinic.org/health/articles/14611-kegel-exercises
+3. Pelvic, Obstetric and Gynaecological Physiotherapy (POGP). Fit for the Future: essential advice and exercises following childbirth. 2026. https://thepogp.co.uk/Resources/119/fit_for_the_future
+4. Barnsley Hospital NHS Foundation Trust. Pelvic floor exercises for women. Pelvic and perinatal physiotherapy, reviewed July 2025. https://www.barnsleyhospital.nhs.uk/services/pelvic-perinatal-physio/pelvic-floor-exercises
+5. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), National Institutes of Health. Kegel exercises. Reviewed November 2021. https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises
+
+Not medical advice. Talk to your doctor about pelvic floor health.
+
+---
